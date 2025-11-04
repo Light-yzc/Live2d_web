@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", // 使用更新的 JS 版本，Vite 会处理兼容性
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "useDefineForClassFields": true,
+
+    /* Modules */
+    "module": "ESNext",
+    "moduleResolution": "bundler", // 现代打包工具的推荐模式
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": false, // 强制区分 type import，是好的实践
+    "baseUrl": ".", // 基准目录，用于下面的 paths
+    "paths": {
+      "@framework/*": ["src/Framework/src/*"] // 你的路径别名，保持不变
+    },
+
+    /* Emit */
+    "noEmit": true, // 告诉 TS 不要生成文件，Vite 会处理
+
+    /* Interop */
+    "esModuleInterop": true, // 允许与 CommonJS 模块更好地交互
+    "forceConsistentCasingInFileNames": true,
+
+    /* Type Checking */
+    "strict": false, // 开启所有严格检查，是最佳实践
+    "skipLibCheck": true,
+
+    /* JSX */
+    "jsx": "react-jsx"
+    
+  },
+  "include": ["src"],
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}

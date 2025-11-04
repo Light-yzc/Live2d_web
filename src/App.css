@@ -1,0 +1,10 @@
+.App-header {
+  width: 25vw;
+  text-align: center;
+}
+.btn {
+  text-align: center;
+  display:flex;
+  margin:20px auto;
+  padding-top: auto;
+}
